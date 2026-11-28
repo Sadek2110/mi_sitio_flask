@@ -1,12 +1,37 @@
 {% extends "layout.html" %}
 
-{% block title %}Acerca de · Mi sitio{% endblock %}
+{% block title %}Acerca de · Sadek Flask U4{% endblock %}
 
 {% block content %}
 <section class="panel">
+  <p class="etiqueta">Sobre el proyecto</p>
   <h1>Acerca de</h1>
-  <p>Esta es la página «Acerca de» del proyecto paralelo de la Unidad 4 (Funciones).</p>
-  <p>El sitio utiliza herencia de plantillas con Jinja2, rutas dinámicas, bucles en plantillas, manejo de error 404 y estilos CSS personalizados mediante variables en <code>:root</code>.</p>
-  <p><strong>Actualización publicada (Ejercicio 5):</strong> este párrafo se ha añadido tras la primera publicación y se ha subido al repositorio con <code>git push</code> para verificar el redespliegue automático en Render.</p>
+  <p class="entradilla">
+    Sitio desarrollado para el Proyecto paralelo de la Unidad 4 del módulo <em>Estructuras de control en Python</em>.
+  </p>
+  <p>
+    Incluye herencia de plantillas con Jinja2, navegación con estado activo, página de contacto, ruta dinámica con parámetro en la URL, renderizado de listas con bucles, control personalizado del error 404 y despliegue en Render con Gunicorn.
+  </p>
+
+  <dl class="ficha">
+    <div class="ficha-fila">
+      <dt>Framework</dt>
+      <dd>Flask 3 + Jinja2</dd>
+    </div>
+    <div class="ficha-fila">
+      <dt>Servidor WSGI</dt>
+      <dd>Gunicorn (producción en Render)</dd>
+    </div>
+    <div class="ficha-fila">
+      <dt>Estilos</dt>
+      <dd>CSS puro con variables en <code>:root</code></dd>
+    </div>
+  </dl>
+
+  <div class="nota-actualizacion">
+    <p>
+      <strong>Actualización publicada (Ejercicio 5):</strong> este bloque se añadió tras la primera publicación y se subió al repositorio con <code>git push</code> para comprobar el redespliegue automático en Render.
+    </p>
+  </div>
 </section>
 {% endblock %}

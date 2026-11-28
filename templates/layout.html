@@ -9,8 +9,8 @@
 <body>
   <header>
     <div class="container barra">
-      <a class="logo" href="{{ url_for('home') }}">Mi aplicación web</a>
-      <nav>
+      <a class="logo" href="{{ url_for('home') }}">Sadek · Flask U4</a>
+      <nav aria-label="Navegación principal">
         <ul class="menu">
           <li><a href="{{ url_for('home') }}" class="{{ 'activo' if request.endpoint == 'home' }}">Inicio</a></li>
           <li><a href="{{ url_for('about') }}" class="{{ 'activo' if request.endpoint == 'about' }}">Acerca de</a></li>
@@ -23,5 +23,12 @@
   <main class="container">
     {% block content %}{% endblock %}
   </main>
+
+  <footer>
+    <div class="container pie">
+      <span>CPIFP Alan Turing · Especialización en Python</span>
+      <span>Proyecto paralelo U4 · Flask</span>
+    </div>
+  </footer>
 </body>
 </html>

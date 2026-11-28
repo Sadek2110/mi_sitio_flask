@@ -1,16 +1,36 @@
 {% extends "layout.html" %}
 
-{% block title %}Contacto · Mi sitio{% endblock %}
+{% block title %}Contacto · Sadek Flask U4{% endblock %}
 
 {% block content %}
 <section class="panel">
+  <p class="etiqueta">Ejercicio 1 · Nueva ruta</p>
   <h1>Contacto</h1>
-  <p>Puedes contactar conmigo para cualquier duda sobre este proyecto de Flask.</p>
-  <ul>
-    <li><strong>Centro:</strong> CPIFP Alan Turing (Málaga)</li>
-    <li><strong>Curso:</strong> Especialización en Python</li>
-    <li><strong>Módulo:</strong> Estructuras de control en Python (U4 · Funciones)</li>
-    <li><strong>GitHub:</strong> <a href="https://github.com/Sadek2110">github.com/Sadek2110</a></li>
-  </ul>
+  <p class="entradilla">
+    Información de contacto y datos académicos del proyecto.
+  </p>
+
+  <dl class="ficha">
+    <div class="ficha-fila">
+      <dt>Centro</dt>
+      <dd>CPIFP Alan Turing (Málaga)</dd>
+    </div>
+    <div class="ficha-fila">
+      <dt>Curso</dt>
+      <dd>Especialización en Python</dd>
+    </div>
+    <div class="ficha-fila">
+      <dt>Módulo</dt>
+      <dd>Estructuras de control en Python · U4 (Funciones)</dd>
+    </div>
+    <div class="ficha-fila">
+      <dt>GitHub</dt>
+      <dd><a href="https://github.com/Sadek2110">github.com/Sadek2110</a></dd>
+    </div>
+    <div class="ficha-fila">
+      <dt>Repositorio</dt>
+      <dd><a href="https://github.com/Sadek2110/mi_sitio_flask">Sadek2110/mi_sitio_flask</a></dd>
+    </div>
+  </dl>
 </section>
 {% endblock %}

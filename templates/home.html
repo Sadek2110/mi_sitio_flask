@@ -1,24 +1,39 @@
 {% extends "layout.html" %}
 
-{% block title %}Inicio · Mi sitio{% endblock %}
+{% block title %}Inicio · Sadek Flask U4{% endblock %}
 
 {% block content %}
 <section class="panel">
-  <h1>Mi página de inicio</h1>
-  <p>Esta es una aplicación web creada con Python y Flask para el Proyecto paralelo de la Unidad 4.</p>
+  <p class="etiqueta">Unidad 4 · Funciones</p>
+  <h1>Mi primer sitio web con Flask</h1>
+  <p class="entradilla">
+    Aplicación web construida con Python, plantillas Jinja2 y estilos propios definidos mediante variables CSS en <code>:root</code>.
+  </p>
 
-  <h2>Cursos disponibles</h2>
-  <ul>
+  <h2>Cursos del programa</h2>
+  <ul class="lista-cursos">
     {% for curso in cursos %}
-      <li>{{ curso }}</li>
+      <li>
+        <span class="num">0{{ loop.index }}</span>
+        <span>{{ curso }}</span>
+      </li>
     {% endfor %}
   </ul>
 
-  <p>
-    Prueba la ruta dinámica de saludo:
-    <a href="{{ url_for('saludo', nombre='Sadek') }}">/hola/Sadek/</a>
-  </p>
+  <div class="saludo-box">
+    <p>Prueba la ruta dinámica <code>/hola/&lt;nombre&gt;/</code> escribiendo un nombre o eligiendo un ejemplo:</p>
+    <form class="saludo-form" onsubmit="event.preventDefault(); const n = this.nombre.value.trim(); if (n) window.location.href = '/hola/' + encodeURIComponent(n) + '/';">
+      <input type="text" name="nombre" placeholder="Escribe un nombre..." aria-label="Nombre para saludar" required>
+      <button type="submit">Saludar</button>
+    </form>
+    <div class="ejemplos">
+      Ejemplos:
+      <a href="{{ url_for('saludo', nombre='Sadek') }}">/hola/Sadek/</a>
+      <a href="{{ url_for('saludo', nombre='Ana') }}">/hola/Ana/</a>
+      <a href="{{ url_for('saludo', nombre='Python') }}">/hola/Python/</a>
+    </div>
+  </div>
 
-  <p><em>Versión 1.1 · Actualizada mediante <code>git push</code> (noviembre 2026).</em></p>
+  <p class="meta-version">v1.1 · Actualizada mediante git push (noviembre 2026)</p>
 </section>
 {% endblock %}

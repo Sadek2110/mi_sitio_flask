@@ -1,12 +1,24 @@
 {% extends "layout.html" %}
 
-{% block title %}Hola, {{ nombre }} · Mi sitio{% endblock %}
+{% block title %}Hola, {{ nombre }} · Sadek Flask U4{% endblock %}
 
 {% block content %}
 <section class="panel">
+  <p class="etiqueta">Ejercicio 2 · Ruta dinámica</p>
   <h1>¡Hola, {{ nombre }}!</h1>
-  <p>Bienvenido/a a esta página generada dinámicamente con Flask a partir del parámetro de la URL.</p>
-  <p>Puedes cambiar el nombre directamente en la dirección del navegador, por ejemplo <code>/hola/Ana/</code> o <code>/hola/Carlos/</code>.</p>
-  <p><a href="{{ url_for('home') }}">Volver al inicio</a></p>
+  <p class="entradilla">
+    Esta vista recibe el parámetro <code>{{ nombre }}</code> directamente desde la URL <code>/hola/&lt;nombre&gt;/</code> y lo inserta en la plantilla con Jinja2.
+  </p>
+  <p>
+    Puedes cambiar el nombre directamente en la barra de direcciones o volver a probar otro desde la página principal.
+  </p>
+
+  <div class="ejemplos">
+    Probar otro:
+    <a href="{{ url_for('saludo', nombre='Sadek') }}">Sadek</a>
+    <a href="{{ url_for('saludo', nombre='Ana') }}">Ana</a>
+    <a href="{{ url_for('saludo', nombre='Carlos') }}">Carlos</a>
+    <a href="{{ url_for('home') }}">← Volver al inicio</a>
+  </div>
 </section>
 {% endblock %}
