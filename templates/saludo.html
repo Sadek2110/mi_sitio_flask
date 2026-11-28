@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %}Hola, {{ nombre }} · Mi sitio{% endblock %}
+
+{% block content %}
+<section class="panel">
+  <h1>¡Hola, {{ nombre }}!</h1>
+  <p>Bienvenido/a a esta página generada dinámicamente con Flask a partir del parámetro de la URL.</p>
+  <p>Puedes cambiar el nombre directamente en la dirección del navegador, por ejemplo <code>/hola/Ana/</code> o <code>/hola/Carlos/</code>.</p>
+  <p><a href="{{ url_for('home') }}">Volver al inicio</a></p>
+</section>
+{% endblock %}
